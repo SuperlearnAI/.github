@@ -1,3 +1,3 @@
-# Superlearn AI
+# Profile of Superlearn
 
-"AI for Learning"
+Edit "README.md" into "profile" folder
